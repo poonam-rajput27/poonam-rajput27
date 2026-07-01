@@ -32,16 +32,16 @@ I'm a passionate **software engineer** with an interest in **full satck**. I enj
 ## 📌 Featured Projects
 
 ### 🌟 Project One
-
-Short description of your project and its impact.
+ amazon web Scraping
 
 ### 🌟 Project Two
+college duniya web_scfaping
 
-Short description of your project and technologies used.
 
 ### 🌟 Project Three
+generating synthetic data and storing into SQLite
 
-Short description of your project and achievements.
+
 
 ---
 
@@ -55,9 +55,7 @@ Short description of your project and achievements.
 
 ## 🤝 Connect With Me
 
-* LinkedIn: https://linkedin.com/in/your-profile
-* Portfolio: https://yourwebsite.com
-* Email: [your.email@example.com](mailto:your.email@example.com)
+* Email: [poonamrajputdamla@gemail.com]
 
 ---
 
